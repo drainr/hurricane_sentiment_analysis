@@ -7,28 +7,28 @@ VADER vs. RoBERTa Agreement Metrics
 ------------------------------------------------------------
   roberta/reddit_relevant_posts_vader_roberta.csv
 ------------------------------------------------------------
-  Rows analysed   : 3,418
-  Raw agreement   : 0.4637  (46.4%)
-  Cohen's kappa   : 0.2401  [Fair]
+  Rows analysed   : 3,413
+  Raw agreement   : 0.4638  (46.4%)
+  Cohen's kappa   : 0.2400  [Fair]
 
   Confusion matrix (rows = VADER, columns = RoBERTa):
                     RoBERTa_negative  RoBERTa_neutral  RoBERTa_positive
     VADER_negative               616              438                17
-    VADER_neutral                129              794                12
-    VADER_positive               322              915               175
+    VADER_neutral                129              793                12
+    VADER_positive               322              912               174
 
 ------------------------------------------------------------
   roberta/reddit_relevant_comments_vader_roberta.csv
 ------------------------------------------------------------
-  Rows analysed   : 122,026
+  Rows analysed   : 121,053
   Raw agreement   : 0.5162  (51.6%)
-  Cohen's kappa   : 0.3042  [Fair]
+  Cohen's kappa   : 0.3043  [Fair]
 
   Confusion matrix (rows = VADER, columns = RoBERTa):
                     RoBERTa_negative  RoBERTa_neutral  RoBERTa_positive
-    VADER_negative             27179            10383               831
-    VADER_neutral               7658            23530              1446
-    VADER_positive             14889            23834             12276
+    VADER_negative             26920            10315               826
+    VADER_neutral               7575            23400              1431
+    VADER_positive             14739            23674             12173
 
 ------------------------------------------------------------
   roberta/facebook_posts_vader_roberta.csv
@@ -89,15 +89,15 @@ VADER vs. RoBERTa Agreement Metrics
 ------------------------------------------------------------
   POOLED
 ------------------------------------------------------------
-  Rows analysed   : 188,337
-  Raw agreement   : 0.5468  (54.7%)
-  Cohen's kappa   : 0.3424  [Fair]
+  Rows analysed   : 187,359
+  Raw agreement   : 0.5470  (54.7%)
+  Cohen's kappa   : 0.3426  [Fair]
 
   Confusion matrix (rows = VADER, columns = RoBERTa):
                     RoBERTa_negative  RoBERTa_neutral  RoBERTa_positive
-    VADER_negative             34803            14991              1275
-    VADER_neutral              10809            42285              3328
-    VADER_positive             19456            35501             25889
+    VADER_negative             34544            14923              1270
+    VADER_neutral              10726            42154              3313
+    VADER_positive             19306            35338             25785
 
 
 ============================================================
@@ -132,15 +132,15 @@ VADER vs. RoBERTa Agreement Metrics
 ------------------------------------------------------------
   Hurricane: milton
 ------------------------------------------------------------
-  Rows analysed   : 112,517
-  Raw agreement   : 0.5384  (53.8%)
-  Cohen's kappa   : 0.3310  [Fair]
+  Rows analysed   : 111,539
+  Raw agreement   : 0.5387  (53.9%)
+  Cohen's kappa   : 0.3314  [Fair]
 
   Confusion matrix (rows = VADER, columns = RoBERTa):
                     RoBERTa_negative  RoBERTa_neutral  RoBERTa_positive
-    VADER_negative             22641             9265               736
-    VADER_neutral               6739            24721              1748
-    VADER_positive             12173            21277             13217
+    VADER_negative             22382             9197               731
+    VADER_neutral               6656            24590              1733
+    VADER_positive             12023            21114             13113
 
 
 ============================================================
@@ -149,15 +149,15 @@ VADER vs. RoBERTa Agreement Metrics
 ------------------------------------------------------------
   Source type: community_discussion
 ------------------------------------------------------------
-  Rows analysed   : 186,132
-  Raw agreement   : 0.5474  (54.7%)
-  Cohen's kappa   : 0.3431  [Fair]
+  Rows analysed   : 185,154
+  Raw agreement   : 0.5476  (54.8%)
+  Cohen's kappa   : 0.3433  [Fair]
 
   Confusion matrix (rows = VADER, columns = RoBERTa):
                     RoBERTa_negative  RoBERTa_neutral  RoBERTa_positive
-    VADER_negative             34180            14833              1263
-    VADER_neutral              10633            42016              3301
-    VADER_positive             19071            35140             25695
+    VADER_negative             33921            14765              1258
+    VADER_neutral              10550            41885              3286
+    VADER_positive             18921            34977             25591
 
 ------------------------------------------------------------
   Source type: government
