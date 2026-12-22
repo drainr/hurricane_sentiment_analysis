@@ -8,9 +8,16 @@ hand-written. Two cross-cutting files stay at the `docs/` root.
 
 - `README.md` — this index.
 
+## Documents copied from Google Drive
+
+The files marked "Copied from Drive" below existed only on the shared Google Drive until 2026-12-18. They are copied as they were, without corrections. The Word documents are kept in their original `.docx` format. The two Drive notebooks (`RoBERTa.ipynb`, `BERTopic.ipynb`) are not copied yet: they differ from the versions in `code/`, and which version to keep is still open.
+
 ## week1/ — setup, audit, Reddit exploration
 
 - `subreddit_selection_and_counts.md` — subreddit selection + per-subreddit/hurricane counts.
+- `facebook_data_audit.md` — Facebook data audit and standardization report (June 3). Copied from Drive `Summer2026/Week1 Deliverables/facebook_data_audit.md` on 2026-12-18.
+- `reddit_access_decision.docx` — comparison of the four Reddit collection options (Arctic Shift, Pushshift, PRAW, Apify). Copied from Drive `Summer2026/Week1 Deliverables/reddit access decision` on 2026-12-18.
+- `final_literature_review.docx` — literature review. Copied from Drive `Summer2026/Week1 Deliverables/final literature review` on 2026-12-18.
 
 ## week2/ — collection + unified VADER
 
@@ -19,6 +26,8 @@ hand-written. Two cross-cutting files stay at the `docs/` root.
 ## week3/ — RoBERTa + agreement
 
 - `roberta_processing_log.md` — RoBERTa scoring stats (truncation, runtime, failures). Hand-pasted from `code/week3_roberta_agreement/RoBERTa.ipynb`.
+- `annotation_protocol.docx` — labeling rules for the 400-item gold standard. Copied from Drive `Summer2026/Annotation Protocol — Hurricane Sentiment Ground Truth` on 2026-12-18.
+- `disagreement_analysis.docx` — analysis of the 100 sampled VADER/RoBERTa disagreements (`data/roberta/disagreement_examples_100.csv`). Copied from Drive `Summer2026/Week3 Deliverables/Disagreement analysis` on 2026-12-18. Its percentages come from the June 22 `agreement_metrics.txt`, before the July 3 removal of White House comments from the Reddit files.
 
 ## week4/ — BERTopic + annotation
 
