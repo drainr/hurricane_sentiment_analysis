@@ -236,6 +236,10 @@ def main():
     if "source_type" not in combined.columns:
         combined["source_type"] = pd.NA
 
+    # Facebook rows have no source_type in the input files. Label them
+    # "facebook" (the name chi_square_results.md uses). Until 2026-12-22 they
+    # were labeled "community_discussion", which mixed them with Reddit in the
+    # "By source type" section (advisor asked for this fix, cleanup row 32).
     if "platform" in combined.columns:
         facebook_mask = (
             combined["platform"]
@@ -243,12 +247,8 @@ def main():
             .str.strip()
             .str.lower()
             .eq("facebook")
-    )
-
-    combined.loc[
-        facebook_mask,
-        "source_type"
-    ] = "community_discussion"
+        )
+        combined.loc[facebook_mask, "source_type"] = "facebook"
 
     combined["source_type"] = (
         combined["source_type"]

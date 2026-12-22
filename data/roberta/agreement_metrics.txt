@@ -149,15 +149,28 @@ VADER vs. RoBERTa Agreement Metrics
 ------------------------------------------------------------
   Source type: community_discussion
 ------------------------------------------------------------
-  Rows analysed   : 185,154
-  Raw agreement   : 0.5476  (54.8%)
-  Cohen's kappa   : 0.3433  [Fair]
+  Rows analysed   : 124,466
+  Raw agreement   : 0.5148  (51.5%)
+  Cohen's kappa   : 0.3026  [Fair]
 
   Confusion matrix (rows = VADER, columns = RoBERTa):
                     RoBERTa_negative  RoBERTa_neutral  RoBERTa_positive
-    VADER_negative             33921            14765              1258
-    VADER_neutral              10550            41885              3286
-    VADER_positive             18921            34977             25591
+    VADER_negative             27536            10753               843
+    VADER_neutral               7704            24193              1443
+    VADER_positive             15061            24586             12347
+
+------------------------------------------------------------
+  Source type: facebook
+------------------------------------------------------------
+  Rows analysed   : 60,688
+  Raw agreement   : 0.6150  (61.5%)
+  Cohen's kappa   : 0.4084  [Fair]
+
+  Confusion matrix (rows = VADER, columns = RoBERTa):
+                    RoBERTa_negative  RoBERTa_neutral  RoBERTa_positive
+    VADER_negative              6385             4012               415
+    VADER_neutral               2846            17692              1843
+    VADER_positive              3860            10391             13244
 
 ------------------------------------------------------------
   Source type: government
