@@ -1,6 +1,7 @@
 # Week 4 Chi-Square Results -- topic_category
 
 Source: `data/merged/master_vader_roberta_topics.csv` (187,359 rows).
+**Note (2026-12-23):** these tables include posts as well as comments (tables 1-2: 942 Facebook posts and 2,165 Reddit posts). The comments-only versions are in `docs/week8/flairs_cleanup/row34_chi_square_comments.md` (cleanup row 34).
 Tests run on the nine shared categories; `excluded` and the four WH-only categories are omitted (structural zeros for FB/Reddit). `government` (WH posts, n=12) excluded as too few.
 
 ## 1. source_type x topic_category (primary)
