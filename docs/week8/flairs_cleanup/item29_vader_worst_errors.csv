@@ -1,0 +1,82 @@
+﻿id,source,text,vader_compound,roberta_label,political_keyword
+phi_deb_Aug1_8_c006,Facebook comments,"your use of “should” simply means the technology doesn’t meet your expectations, which likely indicates a limited understanding of the limits of said technology.
+There’s a lot of constantly shifting wind patterns, and historical data (one of the many variables in the equations) probably isn’t as helpful due to the recent change in climate overall.",0.2263,NEG,no
+phi_deb_Aug3_14_c019,Facebook comments,"that and Debbie’s brother is trying to form right behind her, so at least if he comes this way you will have leftovers. 🥰",0.8074,POS,no
+phi_hel_27_c033,Facebook comments,I didn't say you said you were I'm just saying thankfully your not. Don't get so defensive,0.5092,NEG,no
+phi_mil_39_c137,Facebook comments,right there ain't no one of them that knows what they're doing they try their best but weather is not predictable,0.4667,NEG,no
+phi_mil_61_c174,Facebook comments,same. We moved to pa a few years ago. Born n raised in pinellas and never had this happened never. My parents are in st pete but going to a cat 5 bunker at daddy's job. N yes you're correct about tgh but I think they did the evacuating for them!!! My granddaughter n her mom love 1.5 miles from Indian rocks Beach. Ugh.. we are going there Monday after storm passes and allowed in to see if home in st pete is still there for my parents. I'm just sick over this my anxiety is at a 1000%. Trying to get them ready for all this while in pa has been a whirlwind to say the least. Lord have mercy on Florida,0.8189,NEUTRAL,no
+1fqzdcr,Posts,"Need help to identify location  My parents are staying at a hotel in Asheville area. They called me this morning to tell me the power went out and trees had fallen around the property so no vehicles could get in or out. I haven’t heard from them since and I’m starting to worry. Can anyone look at these photos and tell me what hotel they could be staying at? Hoping to track down some more information on the status of flooding or landslides in their area. We’re starting to worry, but hoping that it’s just cell phone outages.",0.2184,NEG,no
+1fx3hf1,Posts,"Central FL how we feeling about the coming storm? Last major storm to impact us pretty bad was in 2022. I’m feeling pretty nervous about this one!
+
+More nervous for my parents who are in Tampa",0.1776,NEG,no
+1fyrz5u,Posts,Freaking out - mom doesn’t want to evacuate were zone B.  Could anyone seriously tell me if you would also evacuate? And how to convince my mom because I have a 13 month old daughter and my anxiety is rising. She refuses because she has two dogs and is stubborn as a f*cking mule. She says her house is built to withstand hurricane winds and she just had the roof redone but I don’t care!!! I don’t want to risk dying or drowning.,0.2905,NEG,no
+1fz82rk,Posts,FLORIDA WILL SURVIVE MILTON. Can people just calm down a little and let us focus on what we need to do and help us stay better informed instead of berating us and down voting everything we are saying here???,0.8146,NEUTRAL,no
+lfu2iu6,Reddit comments,I guess that’s one way to get back an everyone who rightfully laughed at you for drawing an hurricane path in sharpie and then insisting that’s where the hurricane was headed.,0.4588,NEG,no
+lowxpgi,Reddit comments,"Current projections of storm surge are between 5-8 feet. Tampa reported evacuation of hotels just SW of Tampa Airport. You are going to at least some areas that have MANDATORY EVACUATION like Siesta. 
+So - what do you think? Regardless of what floor you are moving to, do you think its safe to drive through storm surge where you very well can have a powerline down and submergedin water? Do you expect apartment complexes to do tours instead of accessing potential damage to their buildings and surrounding? Get real.",0.7324,NEUTRAL,no
+lp6umb9,Reddit comments,WOW - YOU SHALL NOT PASS!!!!!!!,0.7718,NEG,no
+lp8nbx8,Reddit comments,"I love replies that begin with an ""all due respect"" qualifier. Gated communities were processed ahead of our more modest neighborhood. That was my gripe.
+
+I was trying to get a simple estimate from JEA because I conduct 10 hours of Peritoneal Dialysis every night. I missed last night as power went out just starting therapy. Can't miss tonight. I wanted an estimate pf power repair time to guide my decision to an alternate therapy. I have to cycle 9000 kgs of diasylate through my peritoneal cavity. 
+
+Heather, I have been through dozens of emergency events as that's my profession- operating medical facility maintenance and repair  in blizzards, tornadoes, wildfires, and hurricanes and outbreaks. I reached out to see where the repairs were being made. From that I could have assessed of the damage, I could have made arrangements I would have needed. I've been in FL over 30 years. I know the people of FL and. I don't know if you were born here, but your whole native, Too Cool For School shtick is 25 years too old. Take a peak at the demographics. 
+
+And, *with all due respect*, the effects on JAX were hardly those  of a CAT 4 ripping through the state. Natives would know that.
+
+And a second, with all due respect, you are a prying, know it all, twat.",0.6929,NEG,no
+lqjj8b6,Reddit comments,"St Petersburg native here, panicking. 😳 Please  🙏🏼 God, not again!",0.2003,NEG,no
+lqjr0oc,Reddit comments,The idiot drivers do that nearly daily lmao,0.1531,NEG,no
+lqmnrft,Reddit comments,You should also call your parents and drink more water. Use the hurricane as an excuse to become a better person!,0.5411,POS,no
+lqp0p50,Reddit comments,"At this point, making tons of ice and dumping it in the gulf/ atlantic doesnt seem such a strech to help",0.1027,NEG,no
+lqsp4pp,Reddit comments,"With all the free laid time off between now and November, just think of what these folks could do to rally and organize their supporters and mobilize all the wherewithal of a Congressional office to bring to bear on boots-on-ground storm relief. Have you seen any of them? Heard a peep? It's not like they can even use this time to campaign in good conscience. Where are they? TBF, GA-12 rep and part time one-armed Def Leppard drummer Rick Allen did vote in favor of FEMA aid and has cosigned a bill for hurricane relief for farmers. But where are the rest? Cowerin' Clyde is on the House Appropriations Committee! Not. ONE. Peep!",0.8747,NEUTRAL,yes
+lqupxe7,Reddit comments,"3 month old account with no posts, negative karma, 7 comments with most of them pro-trump. Totally legit.",0.2018,NEUTRAL,yes
+lqvyzc9,Reddit comments,"She’s literally your vice president. While I can agree that your job is important in a very small corner of the world, I’ll remind you that she’s coordinating efforts far beyond a dock. Have a great night. 👍🏼",0.8126,POS,no
+lqw9z2e,Reddit comments,Yup. I've packed what I could in my little car and said goodbye to everything else. 💔,0.2732,NEG,no
+lqwcsrj,Reddit comments,"Politics in our country is embarrassing.  All this ""gotcha"" stuff just blocks people from gaining and understanding of the big picture.  I don't even need to look to k own that he isn't turning down disaster help from FEMA.",0.6479,NEG,yes
+lr0xbv3,Reddit comments,"Easy fix. Send a set amount to the state and let the state distribute it as they see fit. It's the united states, the federal government doesn't need to roll in with beaurocracy and slow up the works. Hell, they messed up a gas can. So, I don't think they can handle the job they appointed themselves to do.",0.0516,NEG,yes
+lr0y1au,Reddit comments,Can’t get more sheltered from the real world than saying something like this,0.3612,NEG,no
+lr0yr90,Reddit comments,You don't need to be delusional TO BELIEVE. You're already delusional to NOT believe it. it's probably not your fault.,0.3089,NEG,no
+lr4iyq1,Reddit comments,13 active Tornado warnings is totally batshit. This storm is something else.,0.128,NEG,no
+lr60v2x,Reddit comments,But I have a hyperlink to look at the GFS I'm providing a heroic service telling people about what it says online!,0.7345,NEUTRAL,no
+lr0zaag,White House comments,"I'm sure u/flaginorout will actually go back and look at the DRF monthly report when it actually comes out this month and next month, since they are interesting in being well informed!",0.75,POS,no
+lr1ze1a,White House comments,"Republicans want ya to cover the rest. Handouts are socialism anyway. 
+
+Get those bootstraps ready.",0.4215,NEG,no
+lr2m6wa,White House comments,"Ah yes, foreign aid approved by Congress and domestic approved by Congress. Clearly, this is Joe Biden's fault...
+
+It's also comparing apples to oranges. Can't believe this is the spin conservatives are going with.",0.8074,NEG,yes
+lr3lanq,White House comments,"I'm super glad that there's been billions for Ukraine and Israel and Taiwan. Those folks are super way more inorganic than a bunch of silly Americans, huh? 
+
+/s for those who have difficulty detecting sarcasm. Of course, in this age, I'm sure there are those who believe that anyway. They seem to have thoroughly infested our government; and in both parties.",0.9118,POS,yes
+lr3rr37,White House comments,"Same, I'm glad that as one of the wealthiest GPDs on planet Earth we can put money towards several different endeavors for the good of mankind 🥰.  Makes me proud to see other patriots, carry on!",0.9628,POS,no
+lr445ag,White House comments,"Oh here we go with the ""I'm the expert"" (on reddit lol) BS. How dare anyone question you?",0.4215,NEG,no
+lr47mks,White House comments,And apparently accepting people's applications. What's your point?,0.3818,NEG,no
+lr4mzug,White House comments,"It's amazing how well it's worked. It really is true, they just say it enough and these people believe anything",0.8393,POS,no
+lr4tq1e,White House comments,"there is more assistance than the fema program
+
+and lets not forget your MAGA darling mike johnson says they dont have to do shit until they get back, because bills have to be added up first.
+
+I also bet this loser here complained about the stim checks over covid ""omg people getting free stuff sure sounds like socialism to me""
+
+it is also hilarious to see these MAGA idiots complain there isnt ENOUGH socialism for their liking.",0.6329,NEG,yes
+lr581x8,White House comments,I liked the FEMA coffins they had during Covid. Those were awesome looking.,0.7845,POS,yes
+lr5he1v,White House comments,Your comment indicates you don't understand how disaster response works. Strongly recommend you try to understand how something works before you viscerally respond to something you don't understand.,0.7842,NEG,no
+lr6vcrs,White House comments,"Ah, got it, obtuse on purpose, enjoy your night.",0.4939,NEUTRAL,no
+lr6w28s,White House comments,"There was a rumor going around about one case in particular and she ended up advocating for a full review including DNA of his case to the governor who ended up performing the review and he was confirmed guilty as his DNA was ultimately found. As a prosecutor she didn't want to relitigate a decades-old murder case that she didn't even have anything to do with just because someone claimed that he was innocent. But finally after a big public outcry she relented and it turns out he wasn't innocent anyway. 
+
+You have to understand when people's lives are on the line in the justice system they will go to any lengths they can to try and convince people that they are innocent. They basically claim that all the evidence tying them to the scene fingerprints and victims items being found in their car was planted by police. That was their defense and well that's technically possible they didn't really have any evidence that proves this. So in the last ditch effort they tried to see if maybe they could use DNA evidence which wasn't available at the time of their conviction in the hopes that maybe they wouldn't find anything and when they tested the DNA they actually did find it.
+
+So I don't know what you're talking about with ""many black inmates.""
+
+And as far as free labor she is not in charge of that that has to do with the Department of corrections her job is just to prove to the court that somebody committed a crime and advocate for the public in getting them behind bars. The DLC handles all inmate labor programs. You can say that the majority of prosecutors across the whole country are using inmates for labor because most states do that as part of their Department of corrections and much of it is codified by the legislature. Prosecutors don't run the prison system they just send people to the prison. 
+
+That's like saying that Kamala Harris or any prosecutor was torturing inmates by putting them in solitary confinement because that's what the prison decided to do as part of their disciplinary procedures. 
+
+It looks like you fell for right wing propaganda again. 
+
+
+Here's a good short video to get you started on her record as prosecutor:
+
+https://www.reddit.com/r/BlackPeopleTwitter/comments/1e9ravd/food_for_thought/",0.3691,NEG,no
+lr804jl,White House comments,This can't be true Reddit is saying everything is perfect and the government has solved everything.,0.5374,NEG,yes
+ls6eodl,White House comments,"Certain members of congress, primarily GOP, voted against increasing funding to FEMA. That happened just before Milton came in for a visit.",0.2732,NEUTRAL,yes
