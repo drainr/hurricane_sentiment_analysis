@@ -598,7 +598,7 @@ def write_markdown(results: List[Dict[str, object]], out_path: Path) -> None:
     h5_rows = [row for row in results if row["hypothesis"] == "H5"]
     if h5_rows:
         lines.extend(["## H5: Reddit subreddit-category differences", "",
-                       "Subreddit mapping — expert: r/TropicalWeather; local: r/tampa, r/sarasota; statewide: r/florida.", "",
+                       "Subreddit mapping — expert: r/TropicalWeather, r/hurricane, r/HurricaneHelene; local: r/tampa, r/sarasota, r/asheville; statewide: r/florida, r/Georgia, r/NorthCarolina.", "",
                        "| model | subset | variant | test | category A | category B | statistic | p-value | Bonferroni p | rank-biserial |",
                        "| --- | --- | --- | --- | --- | --- | ---: | ---: | ---: | ---: |"])
         for row in h5_rows:
