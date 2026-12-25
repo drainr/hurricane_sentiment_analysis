@@ -51,7 +51,7 @@ imported by name after adding `code/common` to `sys.path`.
 - `collect_helene_ext.py`, `collect_milton_ext.py` — Reddit window-extension collectors (2026-06-18).
 
 ## week4_bertopic/
-- `BERTopic.ipynb` (José) — BERTopic per corpus on Colab.
+- `BERTopic.ipynb` (José) — BERTopic per corpus on Colab. Replaced on 2026-12-24 with the Drive copy, which matches the saved topics; the old version is in `archive/`.
 - `label_topics.py`, `plot_topics.py`, `topic_distributions.py` (José) — labeling, figures, chi-square distributions.
 - `build_master.py` (José) — assembles `master_vader_roberta_topics.csv` from the six files (derived snapshot; rebuild, don't hand-edit).
 
@@ -79,6 +79,9 @@ imported by name after adding `code/common` to `sys.path`.
 
 F2 and F5 have no dedicated script: they are produced by `week5_hypotheses/h2_temporal.py`
 and `h5_subreddit.py` respectively.
+
+## archive/
+- Two notebook versions kept for the record, not for use. See `archive/README.md`.
 
 ## week8_reproducibility/
 - `rerun_pipeline.py` — runs every stage in dependency order and writes

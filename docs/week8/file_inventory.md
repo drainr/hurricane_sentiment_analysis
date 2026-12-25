@@ -160,6 +160,7 @@ Recomputed with pandas (not `wc -l`, which inflates counts because comment text 
 | `week5_hypotheses/`        | 10 + `tests/`        | All seven hypothesis tests, ground-truth builder, method evaluation, results tables, `verify_data.py`                                                                                 |
 | `week6_figures/`           | 9                    | Figure generators F1–F9 plus `h7_per_hurricane.py`                                                                                                                                    |
 | `week8_reproducibility/`   | 4                    | `rerun_pipeline.py`, `snapshot_outputs.py`, `recollect.py`, `collection_drift_report.py`                                                                                              |
+| `archive/`                 | 2 notebooks + README | Old `BERTopic.ipynb` (replaced 2026-12-24) and the Drive copy of the RoBERTa Reddit rerun. Kept for the record, not for use                                                           |
 
 ### `data/` — 537 tracked files, 758 MB
 

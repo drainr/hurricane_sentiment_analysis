@@ -10,7 +10,7 @@ hand-written. Two cross-cutting files stay at the `docs/` root.
 
 ## Documents copied from Google Drive
 
-The files marked "Copied from Drive" below existed only on the shared Google Drive until 2026-12-18. They are copied as they were, without corrections. The Word documents are kept in their original `.docx` format, each with a Markdown copy (`.md`, same name) that can be read on GitHub. The two Drive notebooks (`RoBERTa.ipynb`, `BERTopic.ipynb`) are not copied yet: they differ from the versions in `code/`, and which version to keep is still open.
+The files marked "Copied from Drive" below existed only on the shared Google Drive until 2026-12-18. They are copied as they were, without corrections. The Word documents are kept in their original `.docx` format, each with a Markdown copy (`.md`, same name) that can be read on GitHub. The two Drive notebooks were compared with the versions in `code/` on 2026-12-24. The Drive `BERTopic.ipynb` matches the saved results and is now in `code/week4_bertopic/`. The Drive `RoBERTa.ipynb` is the Week 8 Reddit rerun and is in `code/archive/`.
 
 ## week1/ — setup, audit, Reddit exploration
 
