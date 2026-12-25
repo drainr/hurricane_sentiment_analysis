@@ -180,9 +180,9 @@ Largest tracked artifacts: `master_vader_roberta_topics.csv` (72 MB), `reddit_co
 | Directory | Key contents                                                                                                                                          |
 | --------- | ----------------------------------------------------------------------------------------------------------------------------------------------------- |
 | root      | `README.md` (by-week index), **`decision_log.md`**, **`advisor_summary.md`**                                                                          |
-| `week1/`  | `subreddit_selection_and_counts.md`, `facebook_build_log.txt`, `facebook_data_audit.md`, `reddit_access_decision.docx`, `final_literature_review.docx`                                                                                         |
+| `week1/`  | `subreddit_selection_and_counts.md`, `facebook_build_log.txt`, `facebook_data_audit.md`, `reddit_access_decision.docx` + `.md` copy, `final_literature_review.docx` + `.md` copy                                                                                         |
 | `week2/`  | `vader_reproduction_50row.csv` — _no markdown; the thinnest folder in the repo_                                                                       |
-| `week3/`  | `roberta_processing_log.md`, `annotation_protocol.docx`, `disagreement_analysis.docx`                                                                                                                           |
+| `week3/`  | `roberta_processing_log.md`, `annotation_protocol.docx` + `.md` copy, `disagreement_analysis.docx` + `.md` copy                                                                                                                           |
 | `week4/`  | `Topic Codebook.md`, `bertopic_run_log.md`, `interannotator_kappa.md`, `topic_review.md`                                                              |
 | `week5/`  | Hypothesis results, H2/H5 results, method validation, statistical summary and table, data verification                                                |
 | `week6/`  | Per-figure result docs (F1, F3, F4, F6, F7, F8, F9), `figures_status.md`, `hypothesis_results_analysis.md`, `h7_pooled_helene_check.md`               |
